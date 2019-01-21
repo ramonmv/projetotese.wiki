@@ -1,0 +1,33 @@
+Número de Leituras (aceitou termo): 
+Data e horário de Início da Leitura: 
+Data e horário de fim da Leitura: 
+Tempo total de leituras (cálculo inicio e fim):
+
+**[RESPOSTAS]**
+Número de perguntas programadas (respostas as intervenções programadas)
+Número de perguntas respondidas durante a leitura (respostas as intervenções programadas)
+
+**[POSICIONAMENTOS]**
+Número de posicionamentos realizados
+Número de concordância
+Número de discordância
+Número de "não sei" assinalado 
+
+**[DUVIDAS]**
+Número atual de dúvidas
+Dúvidas criadas antes da leitura
+Dúvidas criadas durante a leitura
+Dúvidas criadas após a leitura
+Dúvidas apropriadas de outros
+Dúvidas esclarecidas
+
+**[CERTEZAS]**
+Número de certezas
+Certezas criadas antes da leitura
+Certezas criadas durante a leitura
+Certezas criadas após a leitura
+
+**[Esclarecimentos]**
+Número de esclarecimentos realizados
+Número de esclarecimentos pulados
+
